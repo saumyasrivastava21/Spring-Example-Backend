@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Your bean definitions go here -->
+    <bean id="carSpecification" class="car.constructor.injection.Specification">
+        <property name="make" value="Wagon R"/>
+        <property name="model" value="GWAGON"/>
+    </bean>
+    <bean id ="myCar" class="car.constructor.injection.Car">
+        <constructor-arg ref="carSpecification"/>
+    </bean>
+
+</beans>
